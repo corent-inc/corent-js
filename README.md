@@ -43,7 +43,7 @@ const answer = await client.text.generate("Name three uses for a paperclip.", { 
 console.log(answer.text, answer.costCents);
 ```
 
-The full guide is at [corent.tech/docs/sdk/javascript](https://corent.tech/docs/sdk/javascript).
+More to copy and run: [corent-examples](https://github.com/corent-inc/corent-examples). The full guide is at [corent.tech/docs/sdk/javascript](https://corent.tech/docs/sdk/javascript).
 
 ## Quality and price
 
@@ -214,6 +214,6 @@ Running open models by id, private workspace memory and receipts are covered in 
 
 ## Links
 
-[Docs](https://corent.tech/docs) · [Models](https://corent.tech/models) · [Pricing](https://corent.tech/pricing) · [Python SDK](https://corent.tech/docs/sdk/python) · [MCP connector](https://corent.tech/docs/agents) · [Changelog](CHANGELOG.md)
+[Docs](https://corent.tech/docs) · [Models](https://corent.tech/models) · [Pricing](https://corent.tech/pricing) · [Python SDK](https://github.com/corent-inc/corent-python) · [MCP connector](https://github.com/corent-inc/corent-mcp) · [Changelog](CHANGELOG.md)
 
 Questions: [support@corent.tech](mailto:support@corent.tech). Security: see [SECURITY.md](SECURITY.md). Licensed under [MIT](LICENSE).
