@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.10.1 (2026-12-28)
 
+- The source code is public at [corent-inc/corent-js](https://github.com/corent-inc/corent-js), and the npm page links to it.
 - The package now asks for Node 20. On Node 18, which has no global `crypto`, every call that makes something failed.
 
 ## 0.10.0 (2026-12-24)

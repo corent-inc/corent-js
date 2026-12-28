@@ -44,12 +44,12 @@ const DONE_IMAGE = {
   meta: { model: "image-routed", cost_cents: 6, ...RECEIPT },
 };
 
-test("version 0.10.0 rides on every request", async () => {
+test("version 0.10.1 rides on every request", async () => {
   const pkg = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
-  assert.equal(pkg.version, "0.10.0");
+  assert.equal(pkg.version, "0.10.1");
   const { client, calls } = stub(() => jsonResponse(200, { balance_cents: 1 }));
   await client.balanceCents();
-  assert.equal(calls[0].ua, "corent-js/0.10.0");
+  assert.equal(calls[0].ua, "corent-js/0.10.1");
 });
 
 test("quality and maxCostCents go out as quality and max_cost_cents; nothing extra by default", async () => {
