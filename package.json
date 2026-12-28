@@ -1,0 +1,56 @@
+{
+  "name": "corent-sdk",
+  "version": "0.10.0",
+  "description": "Official JavaScript and TypeScript SDK for Corent: one API for every AI model. Image, video, voice and text, with exact receipts and a price limit on every call.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "typecheck": "tsc --noEmit --strict --target es2022 --lib es2022,dom --module esnext --moduleResolution bundler src/index.ts",
+    "test": "npm run build && node --test test/*.test.js"
+  },
+  "keywords": [
+    "ai",
+    "image-generation",
+    "video-generation",
+    "text-to-speech",
+    "llm",
+    "api",
+    "corent"
+  ],
+  "homepage": "https://corent.tech/docs/sdk/javascript",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/corent-inc/corent-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/corent-inc/corent-js/issues",
+    "email": "support@corent.tech"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
+  }
+}
