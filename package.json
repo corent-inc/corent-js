@@ -1,6 +1,6 @@
 {
   "name": "corent-sdk",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "description": "Official JavaScript and TypeScript SDK for Corent: one API for every AI model. Image, video, voice and text, with exact receipts and a price limit on every call.",
   "license": "MIT",
   "type": "module",

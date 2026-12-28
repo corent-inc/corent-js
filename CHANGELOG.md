@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.2 (2026-12-28)
+
+- Packaged again. The code is the same as 0.10.1.
+- The README links to the Python SDK, the MCP connector and the examples, which are public now.
+
 ## 0.10.1 (2026-12-28)
 
 - The source code is public at [corent-inc/corent-js](https://github.com/corent-inc/corent-js), and the npm page links to it.
