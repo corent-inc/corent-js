@@ -89,7 +89,7 @@ test("films.plan sends the brief and options and returns a typed script and pric
   });
   assert.equal(calls[0].path, "/v1/films/plan");
   assert.equal(calls[0].method, "POST");
-  assert.equal(calls[0].ua, "corent-js/0.10.2");
+  assert.equal(calls[0].ua, "corent-js/0.10.3");
   assert.deepEqual(calls[0].body, {
     brief: BRIEF, duration_s: 50, aspect_ratio: "9:16", resolution: "720p", language: "en", customer_id: "acct_1",
   });

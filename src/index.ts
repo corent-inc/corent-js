@@ -810,7 +810,7 @@ export class Corent {
   ): Promise<Record<string, any>> {
     const headers: Record<string, string> = {
       Authorization: `Bearer ${this.apiKey}`,
-      "User-Agent": "corent-js/0.10.2",
+      "User-Agent": "corent-js/0.10.3",
     };
     // A FormData body sets its own multipart boundary; naming a type here
     // would break it.

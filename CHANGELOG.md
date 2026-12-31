@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.3 (2026-12-31)
+
+- Packaged again. The code is the same as 0.10.2.
+- The contact address on npm is support@corent.tech.
+
 ## 0.10.2 (2026-12-28)
 
 - Packaged again. The code is the same as 0.10.1.
